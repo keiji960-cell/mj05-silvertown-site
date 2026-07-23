@@ -1,0 +1,23 @@
+{
+  "name": "더클래식500",
+  "region": "서울",
+  "address": "서울시 광진구 능동로 90",
+  "totalUnits": null,
+  "operationType": "임대형 (3년 계약, 재계약 갱신)",
+  "priceTier": "고가형",
+  "priceStatus": "공식출처확인",
+  "pricingTiers": [
+    {
+      "label": "1~2인 기준",
+      "deposit": "1,000,000,000원",
+      "monthlyFee": "1,750,000원 (월 이용료)",
+      "note": "공동관리비 2,676,000원 + 세대관리비 300,000원(전세대 평균) 별도, 식대 1식 16,000원(의무식 1인 20식/2인 40식)"
+    }
+  ],
+  "officialUrl": "https://www.theclassic500.com/board/service.do",
+  "source": {
+    "name": "더클래식500 공식 홈페이지 입주안내",
+    "url": "https://www.theclassic500.com/board/service.do",
+    "asOfDate": "2026-07-22"
+  }
+}

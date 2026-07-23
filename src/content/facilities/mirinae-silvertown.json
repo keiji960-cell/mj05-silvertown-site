@@ -1,0 +1,23 @@
+{
+  "name": "미리내실버타운",
+  "region": "경기",
+  "address": "경기도 안성시 양성면 미리내성지로 386-27",
+  "totalUnits": 240,
+  "operationType": "천주교 수원교구 사회복지법인 오로지종합복지원 산하 시설(임대형 성격) — 언론보도 기준. 2001년 9월 개원. ※ 같은 미리내성지 권역의 '안성크리스찬휴빌리지'(미리내성지로 274-31)와는 번지수가 달라 별개 시설로 판단",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "가격 정보는 실버타운 정보 중개 사이트(2차 매체)에서만 발견되어 게시하지 않음. 개별 시설(031-672-0813)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "전노협게시판 - 미리내실버타운 유무상통마을",
+    "url": "http://seniortown.or.kr/cjnh/bbs/board.php?bo_table=mem_site&wr_id=9",
+    "asOfDate": "2026-07-23"
+  }
+}

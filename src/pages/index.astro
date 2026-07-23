@@ -1,0 +1,47 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('posts')).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+const facilities = await getCollection('facilities');
+---
+<Layout title="실버타운 정보 비교" description="공식 출처 또는 언론 교차검증을 거친 실버타운(시니어타운) 가격·기본 정보를 비교합니다.">
+  <section class="hero">
+    <div>
+      <p class="hero-eyebrow">가격이 제각각이라 헷갈리는 실버타운, 출처부터 확인</p>
+      <h1>이 실버타운, 실제 가격은 얼마일까요?</h1>
+      <p class="hero-sub">실버타운 순위·후기 콘텐츠는 많지만, 시설마다 다른 가격 정보를 출처와 함께 정리해주는 곳은 드뭅니다. 공식 홈페이지 또는 2개 이상 언론 교차검증을 거친 가격만, 확인일과 함께 정리했습니다.</p>
+      <ul class="hero-facts">
+        <li>가격은 시설 공식 출처 또는 언론 교차검증(2개 이상 매체 일치)만 게시</li>
+        <li>확인 안 된 항목은 추정하지 않고 "비공개"로 표시</li>
+        <li>2025년 65세 이상 인구 20.3%, 초고령사회 진입 — 통계청</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="category-group">
+    <h2>전체 시설 비교표</h2>
+    <p class="category-hook">현재 {facilities.length}개 시설의 가격·정보를 비교할 수 있습니다(계속 추가 중).</p>
+    <a class="post-card" href="/facilities/">
+      <h3>전체 실버타운 가격 비교표 보기 →</h3>
+    </a>
+  </section>
+
+  {posts.length > 0 && (
+    <section class="category-group">
+      <h2>가이드</h2>
+      <ul class="post-list">
+        {posts.map((post) => (
+          <li>
+            <a class="post-card" href={`/posts/${post.slug}/`}>
+              <h3>{post.data.title}</h3>
+              <p>{post.data.description}</p>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+</Layout>

@@ -1,0 +1,41 @@
+{
+  "name": "VL르웨스트",
+  "region": "서울",
+  "address": "서울시 강서구 마곡 도시개발사업지구",
+  "totalUnits": 810,
+  "operationType": "표준형(보증금+월세) 또는 전환형(보증금만, 월세 없음) 선택 가능",
+  "priceTier": "고가형",
+  "priceStatus": "언론보도교차검증",
+  "pricingTiers": [
+    {
+      "label": "51㎡ 1인",
+      "deposit": "전환형 최소 738,000,000원",
+      "monthlyFee": "2,150,000원 (표준형 기준 관리비)",
+      "note": "전환형은 월세 없이 보증금만 납부. 교차확인: 한국경제(hankyung.com/article/202407065975i), 땅집고(v.daum.net/v/KdGR3Brqga)"
+    },
+    {
+      "label": "81㎡ 1인",
+      "deposit": null,
+      "monthlyFee": "3,200,000원",
+      "note": ""
+    },
+    {
+      "label": "81㎡ 2인",
+      "deposit": null,
+      "monthlyFee": "3,950,000원",
+      "note": ""
+    },
+    {
+      "label": "149㎡ 2인",
+      "deposit": null,
+      "monthlyFee": "5,000,000원",
+      "note": "월 식사 30끼 포함"
+    }
+  ],
+  "officialUrl": "https://www.lottesrc.com/vl/community/router/194",
+  "source": {
+    "name": "한국경제 · 땅집고 (2개 매체 교차확인)",
+    "url": "https://www.hankyung.com/article/202407065975i",
+    "asOfDate": "2026-07-22"
+  }
+}

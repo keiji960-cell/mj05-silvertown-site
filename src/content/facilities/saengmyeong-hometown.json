@@ -1,0 +1,23 @@
+{
+  "name": "생명의빛홈타운",
+  "region": "경기",
+  "address": "경기도 가평군 설악면 봉미산안길 335",
+  "totalUnits": null,
+  "operationType": "임대 (경기데이터드림 공식통계 기준). 입소정원 66명, 현원 40명. 시설 설치일 2022-01-17(경기 내 비교적 신규 시설)",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-5175-7117)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

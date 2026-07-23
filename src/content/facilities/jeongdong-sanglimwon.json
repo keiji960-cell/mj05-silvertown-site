@@ -1,0 +1,23 @@
+{
+  "name": "정동 상림원",
+  "region": "서울",
+  "address": "서울특별시 중구 정동길 21-31",
+  "totalUnits": 98,
+  "operationType": "분양형 — 언론보도 기준(한국경제 집코노미), 공식 홈페이지 확인 불가",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "공식 홈페이지가 폐쇄(네이버 modoo! 서비스 종료, 2025-06-26)되어 확인 불가. 언론·부동산 플랫폼 간 매매가(20~30억원 vs 16억원)·관리비(월 30~50만원 vs 30~40만원) 수치가 서로 엇갈려 교차검증 기준을 충족하지 못해 비공개로 표시"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "서울특별시 노인주거복지시설 현황",
+    "url": "https://news.seoul.go.kr/welfare/archives/436",
+    "asOfDate": "2026-07-23"
+  }
+}

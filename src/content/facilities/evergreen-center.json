@@ -1,0 +1,23 @@
+{
+  "name": "에버그린센터",
+  "region": "경기",
+  "address": "경기도 남양주시 수동면 비룡로1782번길 160 (에덴요양병원 2~5층)",
+  "totalUnits": null,
+  "operationType": "임대 (경기데이터드림 공식통계 기준). 요양병원 건물 2~5층에 입주한 형태. 입소정원 60명, 현원 49명. 시설 설치일 2019-04-01",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-590-7560)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

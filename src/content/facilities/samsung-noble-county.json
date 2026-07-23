@@ -1,0 +1,35 @@
+{
+  "name": "삼성노블카운티",
+  "region": "경기",
+  "address": "경기도 용인시 기흥구 덕영대로 1751 (일반세대·요양센터 운영)",
+  "totalUnits": null,
+  "operationType": "임대 (경기데이터드림 공식통계 기준). 보증금반환식 또는 보증금식 선택 가능 (3년 계약, 재계약 시 보증금 변동 가능). 입소정원 800명, 현원 695명(2026-07-23 경기데이터드림 기준)",
+  "priceTier": "고가형",
+  "priceStatus": "공식출처확인",
+  "pricingTiers": [
+    {
+      "label": "15평(50㎡)",
+      "deposit": "보증금반환식 5.8억~6.3억원 / 보증금식 4.3억~4.8억원",
+      "monthlyFee": "41만원 (월 생활비, 보증금반환식 기준 월세 별도)",
+      "note": "식비 월 95만원(1인 90식 기준) 별도 부과"
+    },
+    {
+      "label": "18평(60㎡)",
+      "deposit": "보증금반환식 7.1억~8.2억원 / 보증금식 5.6억~6.7억원",
+      "monthlyFee": "41만원 (월 생활비, 보증금반환식 기준 월세 별도)",
+      "note": "식비 월 95만원(1인 90식 기준) 별도 부과"
+    },
+    {
+      "label": "36평(119㎡)",
+      "deposit": "보증금반환식 10.6억~15.8억원 / 보증금식 9.1억~14.3억원",
+      "monthlyFee": "41만원 (월 생활비, 보증금반환식 기준 월세 별도)",
+      "note": "식비 월 95만원(1인 90식 기준) 별도 부과"
+    }
+  ],
+  "officialUrl": "https://www.samsungnc.com/kor/noble-county/senior-town/general__service.html",
+  "source": {
+    "name": "삼성노블카운티 공식 홈페이지 서비스 안내(비용)",
+    "url": "https://www.samsungnc.com/kor/noble-county/senior-town/general__service.html",
+    "asOfDate": "2026-07-22"
+  }
+}

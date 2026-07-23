@@ -1,0 +1,47 @@
+{
+  "name": "서울시니어스타워 강남 (강남타워)",
+  "region": "서울",
+  "address": "서울특별시 강남구 자곡로 100-2 (자곡동 631)",
+  "totalUnits": 95,
+  "operationType": "혼합형 — 소유권 이전 가능한 일부 세대(16평·26평·31평)와 개인 전세 계약, 회사 임대 방식이 병행됨(공식 홈페이지 안내 기준). 부동산 등록정보상 세대수는 97호로 소폭 차이",
+  "priceTier": "중가형",
+  "priceStatus": "공식출처확인",
+  "pricingTiers": [
+    {
+      "label": "53.45㎡ (1인)",
+      "deposit": null,
+      "monthlyFee": "1,825,140원",
+      "note": "관리비 1,255,140원+식비 570,000원 합산. 보증금/분양가는 공식 홈페이지 비공개(전화 문의 안내)"
+    },
+    {
+      "label": "57.39㎡ (1인)",
+      "deposit": null,
+      "monthlyFee": "1,900,200원",
+      "note": "관리비+식비 합산. 보증금/분양가 비공개"
+    },
+    {
+      "label": "81.79㎡ (1인)",
+      "deposit": null,
+      "monthlyFee": "2,365,800원",
+      "note": "관리비+식비 합산. 보증금/분양가 비공개"
+    },
+    {
+      "label": "87.26㎡ (1인)",
+      "deposit": null,
+      "monthlyFee": "2,470,760원",
+      "note": "관리비+식비 합산. 보증금/분양가 비공개"
+    },
+    {
+      "label": "103.14㎡ (1인)",
+      "deposit": null,
+      "monthlyFee": "2,767,260원",
+      "note": "관리비+식비 합산. 보증금/분양가 비공개"
+    }
+  ],
+  "officialUrl": "https://m.sst.co.kr/seniors/gangnam.asp",
+  "source": {
+    "name": "서울시니어스타워 공식 홈페이지 강남타워 페이지",
+    "url": "https://m.sst.co.kr/seniors/gangnam.asp",
+    "asOfDate": "2026-07-23"
+  }
+}

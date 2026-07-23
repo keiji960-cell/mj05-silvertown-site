@@ -1,0 +1,23 @@
+{
+  "name": "벽산블루밍 더클래식",
+  "region": "경기",
+  "address": "경기도 하남시 하남대로 770",
+  "totalUnits": null,
+  "operationType": "분양 (경기데이터드림 공식통계 기준). 입소정원 정보 없음, 현원 503명. 시설 설치일 2010-07-30. ※ 서울 광진구의 '더클래식500'(건국대학교 운영)과는 무관한 별개 시설이므로 혼동 주의",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-796-8752)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "하이원빌리지",
+  "region": "서울",
+  "address": "서울특별시 용산구 한강대로40가길 24",
+  "totalUnits": 114,
+  "operationType": "영구입주형 노인복지주택(공식 홈페이지 표현). 운영기관: 재단법인 원불교. 언론보도에서는 임대형으로 분류하기도 함",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "공식 홈페이지(highwon.kr)에 구체적 가격 미게재. 언론보도(2025-08, 한국경제, 단일 소스)로는 보증금 3~7억원, 월생활비 167~257만원으로 보도되었으나 교차검증되지 않아 참고용으로만 남김"
+    }
+  ],
+  "officialUrl": "http://highwon.kr/",
+  "source": {
+    "name": "하이원빌리지 공식 홈페이지",
+    "url": "http://highwon.kr/",
+    "asOfDate": "2026-07-23"
+  }
+}

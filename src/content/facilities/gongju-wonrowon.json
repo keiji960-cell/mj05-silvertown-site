@@ -1,0 +1,23 @@
+{
+  "name": "공주원로원",
+  "region": "충남",
+  "address": "충청남도 공주시 연수원길 47-30",
+  "totalUnits": 100,
+  "operationType": "기독교계 운영 노인복지주택 — 언론·요양기관 정보사이트 기준(공식 홈페이지 확인 못함). 2016년 개원, 대지 약 6,000평·건물 약 3,200평",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "가격 정보는 실버타운 정보 중개 사이트(2차 매체)에서만 발견되어 게시하지 않음. 개별 시설(041-853-2347)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "펴나니 - 요양기관찾기",
+    "url": "https://www.peonani.com/facility/56337/%EA%B3%B5%EC%A3%BC%EC%9B%90%EB%A1%9C%EC%9B%90",
+    "asOfDate": "2026-07-23"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "서울시니어스타워 분당",
+  "region": "경기",
+  "address": "경기도 성남시 분당구 구미로173번길 47 (구미동 297-2)",
+  "totalUnits": 254,
+  "operationType": "혼합(분양+임대, 경기데이터드림 공식통계 기준). 입소정원 400명, 현원 293명(2026-07-23 경기데이터드림 기준)",
+  "priceTier": "중가형",
+  "priceStatus": "공식출처확인",
+  "pricingTiers": [
+    {
+      "label": "83.06㎡ (1인)",
+      "deposit": "325,000,000원",
+      "monthlyFee": "1,606,440원",
+      "note": "2인 기준 월생활비 2,106,440원"
+    },
+    {
+      "label": "141.78㎡",
+      "deposit": "546,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    },
+    {
+      "label": "150.16㎡",
+      "deposit": "535,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    },
+    {
+      "label": "150.88㎡",
+      "deposit": "585,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    },
+    {
+      "label": "159.98㎡",
+      "deposit": "643,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    }
+  ],
+  "officialUrl": "https://m.sst.co.kr/seniors/bundang.asp",
+  "source": {
+    "name": "서울시니어스타워 공식 홈페이지 분당타워 페이지",
+    "url": "https://m.sst.co.kr/seniors/bundang.asp",
+    "asOfDate": "2026-07-23"
+  }
+}

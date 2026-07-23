@@ -1,0 +1,23 @@
+{
+  "name": "동해약천온천실버타운",
+  "region": "강원",
+  "address": "강원특별자치도 동해시 석두골길 145",
+  "totalUnits": 146,
+  "operationType": "대순진리회 산하 대진복지재단 운영 — 언론보도 기준. 시설 내 온천은 별도 업체(㈜동해샘물)와 공동 관리",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "가격 정보는 실버타운 정보 중개 사이트(2차 매체)에서만 발견되어 게시하지 않음. 개별 시설에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": "http://donghaesilver.com/",
+  "source": {
+    "name": "여성경제신문 - 이한세의 실버타운 탐방기 2",
+    "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=231459",
+    "asOfDate": "2026-07-23"
+  }
+}

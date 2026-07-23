@@ -1,0 +1,23 @@
+{
+  "name": "시니어캐슬 클라시온",
+  "region": "서울",
+  "address": "서울특별시 은평구 은평로21길 34-5",
+  "totalUnits": 137,
+  "operationType": "분양형 — 언론보도 기준(고령자주택신문), 공식 홈페이지 접속 불가(classion.co.kr DNS 조회 실패)",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "공식 홈페이지 접속 불가. 단일 언론 소스(고령자주택신문)만 존재해 교차검증 기준 미충족 — 분양 당시 평당 보증금 780만~850만원, 2024년 12월 기준 관리비 월 26만~50만원(137세대 중 74세대 거주)으로 보도됨, 참고용"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "고령자주택신문 - 전호재의 헬스케어 인사이트 22",
+    "url": "https://www.elderlypress.co.kr/news/articleView.html?idxno=53272",
+    "asOfDate": "2026-07-23"
+  }
+}

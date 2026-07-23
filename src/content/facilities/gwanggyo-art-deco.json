@@ -1,0 +1,23 @@
+{
+  "name": "광교아르데코",
+  "region": "경기",
+  "address": "경기도 수원시 영통구 광교로42번길 80",
+  "totalUnits": null,
+  "operationType": "분양 (경기데이터드림 공식통계 기준). 입소정원 261명, 현원 381명으로 통계상 현원이 정원을 초과함(집계 방식 차이 등 원인 불명, 원자료 그대로 게시). 시설 설치일 2017-08-29",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-215-3435)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

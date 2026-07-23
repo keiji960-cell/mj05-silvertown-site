@@ -1,0 +1,23 @@
+{
+  "name": "일붕실버랜드",
+  "region": "경남",
+  "address": "경상남도 의령군 궁류면 청정로 1180-42",
+  "totalUnits": 133,
+  "operationType": "종교단체 관련 운영, 10평형·20평형대 구성 — 언론보도 기준. 1995년 8월 개원",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "한국경제 집코노미 기사(2025-08-14)에서 \"월 100만원 수준\"으로 언급되었으나 단일 소스이고 정확한 평형별 가격표가 아니어서 게시하지 않음. 개별 시설(055-572-7878)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": "http://ilbung.co.kr/",
+  "source": {
+    "name": "일붕실버랜드 공식 홈페이지",
+    "url": "http://ilbung.co.kr/",
+    "asOfDate": "2026-07-23"
+  }
+}

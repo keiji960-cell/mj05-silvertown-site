@@ -1,0 +1,23 @@
+{
+  "name": "수동시니어타운 (수동시니어스타워)",
+  "region": "경기",
+  "address": "경기도 남양주시 수동면 비룡로 801-88",
+  "totalUnits": null,
+  "operationType": "임대 (경기데이터드림 공식통계 기준). 입소정원 296명, 현원 97명. 시설 설치일 2003-09-20. 여성경제신문 등 언론에서는 '수동시니어스타워'로 표기하기도 함(경기데이터드림 공식 명칭은 '수동시니어타운')",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-594-6767)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

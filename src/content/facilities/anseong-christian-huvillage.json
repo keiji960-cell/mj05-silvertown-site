@@ -1,0 +1,23 @@
+{
+  "name": "안성크리스찬휴빌리지",
+  "region": "경기",
+  "address": "경기도 안성시 양성면 미리내성지로 274-31",
+  "totalUnits": null,
+  "operationType": "임대 (경기데이터드림 공식통계 기준). 입소정원 112명, 현원 45명. 시설 설치일 2017-03-06. ※ 같은 미리내성지 권역의 '미리내실버타운'(미리내성지로 386-27)과는 번지수가 달라 별개 시설로 판단",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-671-2295)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

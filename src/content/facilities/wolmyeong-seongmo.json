@@ -1,0 +1,23 @@
+{
+  "name": "월명성모의집",
+  "region": "경북",
+  "address": "경상북도 김천시 남면 추천로 1448-16",
+  "totalUnits": 100,
+  "operationType": "천주교 운영 노인복지주택 — 언론·요양기관 정보사이트 기준(공식 홈페이지 확인 못함). 일부 자료는 세대수를 80세대로 표기해 소스 간 소폭 불일치 있음",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체(14.5평 단일 평형)",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "가격 정보는 실버타운 정보 중개 사이트(2차 매체)에서만 발견되어 게시하지 않음. 개별 시설(054-435-8122)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "펴나니 - 요양기관찾기",
+    "url": "https://www.peonani.com/facility/56297/%EC%9B%94%EB%AA%85%EC%84%B1%EB%AA%A8%EC%9D%98%EC%A7%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%A3%BC%ED%83%9D",
+    "asOfDate": "2026-07-23"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "스프링카운티자이",
+  "region": "경기",
+  "address": "경기도 용인시 기흥구 중동 1147번지 (도로명주소 미확인)",
+  "totalUnits": null,
+  "operationType": "분양 (경기데이터드림 공식통계 기준). 입소정원 2,690명, 현원 2,302명 — 이번 조사 대상 중 최대 규모 시설. 시설 설치일 2019-10-10",
+  "priceTier": "미분류",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "경기데이터드림 공식통계에는 가격 정보가 없음. 개별 시설(전화 031-8067-6017)에 직접 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "경기데이터드림 - 경기도_노인주거복지시설(복지주택) 현황",
+    "url": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=MCZ4DN9T1HFUIARSREQI27661175&infSeq=1",
+    "asOfDate": "2026-07-23"
+  }
+}

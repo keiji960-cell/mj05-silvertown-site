@@ -1,0 +1,41 @@
+{
+  "name": "서울시니어스타워 강서",
+  "region": "서울",
+  "address": "서울특별시 강서구 공항대로 315 (등촌동 669-1)",
+  "totalUnits": 142,
+  "operationType": "미표기(공식 홈페이지에 임대형/분양형 명시 없음, 입주보증금+월생활비 구조). 강서송도병원과 연결되어 있음",
+  "priceTier": "중가형",
+  "priceStatus": "공식출처확인",
+  "pricingTiers": [
+    {
+      "label": "83.06㎡ (1인)",
+      "deposit": "160,000,000원",
+      "monthlyFee": "2,027,150원",
+      "note": "2인 기준 월생활비 2,527,150원"
+    },
+    {
+      "label": "119㎡",
+      "deposit": "290,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    },
+    {
+      "label": "164㎡",
+      "deposit": "380,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    },
+    {
+      "label": "190㎡",
+      "deposit": "460,000,000원",
+      "monthlyFee": null,
+      "note": "월생활비 등 세부 정보는 공식 홈페이지 추가 확인 필요"
+    }
+  ],
+  "officialUrl": "https://m.sst.co.kr/seniors/gangseo.asp",
+  "source": {
+    "name": "서울시니어스타워 공식 홈페이지 강서타워 페이지",
+    "url": "https://m.sst.co.kr/seniors/gangseo.asp",
+    "asOfDate": "2026-07-23"
+  }
+}

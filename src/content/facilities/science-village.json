@@ -1,0 +1,23 @@
+{
+  "name": "사이언스빌리지",
+  "region": "대전",
+  "address": "대전광역시 유성구 대덕대로 522",
+  "totalUnits": 240,
+  "operationType": "과학기술인공제회 설립·운영(공공 성격). A형(2룸형) 140세대+B형(1룸형) 100세대. 2019년 7월 완공 — 언론보도 기준",
+  "priceTier": "저가형",
+  "priceStatus": "비공개",
+  "pricingTiers": [
+    {
+      "label": "전체(A형/B형)",
+      "deposit": null,
+      "monthlyFee": null,
+      "note": "가격 정보는 실버타운 정보 중개 사이트(2차 매체)에서만 발견되어 게시하지 않음. 국내 최초 과학기술인 특화형 실버타운으로 입주 자격에 제한이 있을 수 있어 개별 문의 필요"
+    }
+  ],
+  "officialUrl": null,
+  "source": {
+    "name": "ZDNet Korea",
+    "url": "https://zdnet.co.kr/view/?no=20240414145248",
+    "asOfDate": "2026-07-23"
+  }
+}
