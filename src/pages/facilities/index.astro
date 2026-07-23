@@ -2,15 +2,14 @@
 import Layout from '../../layouts/Layout.astro';
 import { getCollection } from 'astro:content';
 
-const facilities = (await getCollection('facilities')).map((f) => f.data)
+const facilities = (await getCollection('facilities'))
+  .map((f) => ({ slug: f.id.replace(/\.json$/, ''), ...f.data }))
   .sort((a, b) => a.name.localeCompare(b.name, 'ko-KR'));
 
 const asOfDate = facilities[0]?.source.asOfDate ?? '';
 
 const statusBadge = (status: string) =>
   status === '공식출처확인' ? 'badge-normal' : status === '언론보도교차검증' ? 'badge-partial' : 'badge-full';
-
-const slugify = (name: string) => name.replace(/[^\w가-힣]+/g, '-').replace(/^-+|-+$/g, '');
 ---
 <Layout title={`실버타운 ${facilities.length}곳 가격·정보 비교`} description="공식 출처 또는 언론 교차검증을 거친 실버타운(시니어타운) 가격·기본 정보를 비교합니다.">
   <article>
@@ -34,7 +33,7 @@ const slugify = (name: string) => name.replace(/[^\w가-힣]+/g, '-').replace(/^
         <tbody>
           {facilities.map((f) => (
             <tr>
-              <td><a href={`/facilities/${slugify(f.name)}/`}>{f.name}</a></td>
+              <td><a href={`/facilities/${f.slug}/`}>{f.name}</a></td>
               <td>{f.region}</td>
               <td>{f.operationType}</td>
               <td>{f.priceTier}</td>
